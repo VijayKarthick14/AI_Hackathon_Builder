@@ -1,0 +1,29 @@
+# Dependency directories
+node_modules/
+frontend/node_modules/
+
+# Python Virtual Environments
+.venv/
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Local Environment and Secrets
+.env
+backend/.env
+frontend/.env
+
+# Local database files
+*.db
+backend/hackathon.db
+
+# Production Builds
+dist/
+frontend/dist/
+
+# IDE/Local Settings
+.vscode/
+.idea/
+.agents/
+.gemini/
